@@ -1,0 +1,3 @@
+Why is UX portfolio important in job hunting? What should I showcase in my UX portfolio? What is a case study and how to come up with a good one? I’ve never done a case study or designed anything, where do I start? Which format is the best? How to make my portfolio stand out? How can I improve my portfolio?What are the best ways to apply for jobs and get interviews?
+
+![](https://miro.medium.com/max/875/1*E4IIoarCsV0k79c2EM1r4w.jpeg)
